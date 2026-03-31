@@ -14,7 +14,7 @@
 >   https://elakkiya2469.github.io/1-Credit-course/
 >
 > - Kindly submit the Vercel Deployment URL
->   elakkiya-nw757y82c-elakkiyass001-1182s-projects.vercel.app
+> - https://elakkiyag.vercel.app/
 >
 > - Kindly submit the GitHub Pages (Documentation) URL
 > https://github.com/Elakkiya2469/1-Credit-course/blob/main/README.md
