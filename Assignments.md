@@ -3,35 +3,35 @@
 # 1 Certification Requirement
 > - AI Fluency for Students
 >
-> Kindly submit the verification link here 
+> https://verify.skilljar.com/c/jy4mmyxre4z5
 > - Introduction to Agent Skills
 >
-> Kindly submit the verification link here
+> https://verify.skilljar.com/c/7cxd77nvakkg
 > 
-> Kindly upload the certifications PDF in Google Drive Link
+> https://drive.google.com/drive/folders/171EdSNls5R5mLsVzhJTicmjPQ946YwvS?usp=drive_link
 
 # 2 Individual Project: Personal Portfolio
 > Personal Portfolio Project
 >
-> - Kindly submit the GitHub Repo URL
+> - https://github.com/raghavjr10/AIML-1-CREDIT
 >
-> - Kindly submit the Vercel Deployment URL
+> - aiml-one-credit-eta.vercel.app
 >
-> - Kindly submit the GitHub Pages (Documentation) URL
+> - https://raghavjr10.github.io/AIML-1-CREDIT/
 
 # 3 Team Project: AI Full Stack Application
 > Team Project: AI Full Stack Application
 >
-> - Kindly submit the GitHub Repo URL
+> - https://github.com/Harishaiml/swapgyaan.ai
 >
-> - Kindly submit the Live Application URL (Domain)
+> - https://swapgyaan-ai.web.app/
 >
-> - Kindly submit the GitHub Pages (Documentation) URL
+> - https://jaishivani.github.io/1credit_full_Website/
 
 # 4 Linkedin Post
 > Submit the LinkedIn post URL
 > 
-> [LinkedIn post URL]
+> https://www.linkedin.com/posts/raghav-vijayaraj-537b1328a_learningjourney-softwaredevelopment-github-ugcPost-7444638350717837313-xt5s?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEZJzDsB7CFydE76ab0PDm943e49ODlro_M
 
 ## For Second Year Buddies
 
