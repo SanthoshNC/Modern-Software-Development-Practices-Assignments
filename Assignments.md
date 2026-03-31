@@ -3,35 +3,36 @@
 # 1 Certification Requirement
 > - AI Fluency for Students
 >
-> Kindly submit the verification link here 
+> http://verify.skilljar.com/c/xzmmx2vg4kg4
 > - Introduction to Agent Skills
 >
-> Kindly submit the verification link here
+> http://verify.skilljar.com/c/ttncv342asfh
 > 
-> Kindly upload the certifications PDF in Google Drive Link
+> https://drive.google.com/drive/folders/1f9NDUmFkBz-pXqLkTgWgcQK5KV12vQ0K
+> 
 
 # 2 Individual Project: Personal Portfolio
 > Personal Portfolio Project
 >
-> - Kindly submit the GitHub Repo URL
+> - https://github.com/ArshiyaNasirin/AIML-One-Credit
 >
-> - Kindly submit the Vercel Deployment URL
+> - https://arshiyanasirin.vercel.app/portfolio.html
 >
-> - Kindly submit the GitHub Pages (Documentation) URL
+> - https://github.com/ArshiyaNasirin/AIML-One-Credit/tree/v1
 
 # 3 Team Project: AI Full Stack Application
 > Team Project: AI Full Stack Application
 >
-> - Kindly submit the GitHub Repo URL
+> - https://github.com/ArshiyaNasirin/Onecredit-Fullstack
 >
-> - Kindly submit the Live Application URL (Domain)
+> - https://fielddeskfarm.vercel.app/
 >
-> - Kindly submit the GitHub Pages (Documentation) URL
+> - https://github.com/ArshiyaNasirin/Onecredit-Fullstack/tree/docs/pages-documentation
 
 # 4 Linkedin Post
 > Submit the LinkedIn post URL
 > 
-> [LinkedIn post URL]
+> [https://www.linkedin.com/posts/arshiyanasirin-m_softwaredevelopment-ai-machinelearning-activity-7444669890688634880-61vu?utm_source=share&utm_medium=member_android&rcm=ACoAAEbZPXMBSB3m07yG7irG12kjraWkeqDqHTM]
 
 ## For Second Year Buddies
 
