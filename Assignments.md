@@ -27,15 +27,17 @@
 > Team Project: AI Full Stack Application
 >
 > - Kindly submit the GitHub Repo URL
->
+> https://github.com/Harikarthick28/meeko_web_app
+
 > - Kindly submit the Live Application URL (Domain)
->
+> https://meeko-song-player.web.app/
+
 > - Kindly submit the GitHub Pages (Documentation) URL
+> https://harikarthick28.github.io/meeko_web_app/
 
 # 4 Linkedin Post
 > Submit the LinkedIn post URL
-> 
-> [LinkedIn post URL]
+> https://www.linkedin.com/posts/sharumathi-p_modernsoftwaredevelopment-onecreditcourse-activity-7444770430583894016-nV9G?utm_source=share&utm_medium=member_desktop&rcm=ACoAAElLtQgBET37PaL7SavNONPqvEkDNOaN7BA
 
 ## For Second Year Buddies
 
