@@ -2,45 +2,34 @@
 
 # 1 Certification Requirement
 > - AI Fluency for Students
->
-> Kindly submit the verification link here 
+>   http://verify.skilljar.com/c/nbvss7soqwzn
+
 > - Introduction to Agent Skills
->
-> Kindly submit the verification link here
+>   http://verify.skilljar.com/c/nbgfmaaykkxz
 > 
 > Kindly upload the certifications PDF in Google Drive Link
 
 # 2 Individual Project: Personal Portfolio
 > Personal Portfolio Project
 >
-> - Kindly submit the GitHub Repo URL
+> - https://github.com/Nissanth25/One-Credit
 >
-> - Kindly submit the Vercel Deployment URL
+> - https://nissanth.vercel.app/
 >
-> - Kindly submit the GitHub Pages (Documentation) URL
+> - https://github.com/Nissanth25/One-Credit/blob/documentation/docs.md
 
 # 3 Team Project: AI Full Stack Application
 > Team Project: AI Full Stack Application
 >
-> - Kindly submit the GitHub Repo URL
+> - https://github.com/Sudharsan2006/PSNOVA_AI
 >
-> - Kindly submit the Live Application URL (Domain)
+> - https://psnovaai.sudharsanrv.dev/
 >
-> - Kindly submit the GitHub Pages (Documentation) URL
+> - https://sudharsan2006.github.io/PSNOVA_AI/
 
 # 4 Linkedin Post
 > Submit the LinkedIn post URL
 > 
-> [LinkedIn post URL]
+> https://www.linkedin.com/posts/nissanth-s-p-041b94289_modernsoftwaredevelopment-professionalgrowth-activity-7444416260530139136-cB1M?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAEYeyDEBKysQ11pVEYxNR-fmd-XtNhyaOOU
 
-## For Second Year Buddies
-
-# 5 Certification Requirement
-> - Introduction to Model Context Protocol
->
-> Kindly submit the verification link here 
-> 
-> Kindly upload the certifications PDF in Google Drive Link
-
-# 6 GitHub Profile README
-> Kindly submit your GitHub Profile README URL
+                        
