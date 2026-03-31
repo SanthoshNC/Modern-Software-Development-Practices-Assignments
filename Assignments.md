@@ -22,16 +22,16 @@
 
 # 3 Team Project: AI Full Stack Application
 > Team Project: AI Full Stack Application
->
+>https://vercel.com/priyahema410-8534s-projects/notes-generator-zfdu
 > - Kindly submit the GitHub Repo URL
->
+>https://github.com/Dhinesha/Notes_Generator
 > - Kindly submit the Live Application URL (Domain)
->
+>https://vercel.com/priyahema410-8534s-projects/notes-generator-zfdu
 > - Kindly submit the GitHub Pages (Documentation) URL
-
+> https://github.com/Dhinesha/Notes_Generator/blob/main/README.md
 # 4 Linkedin Post
 > Submit the LinkedIn post URL
-> 
+> https://www.linkedin.com/posts/dhinesha-g-673601292_moderndevelopment-buildwithai-learningbydoing-ugcPost-7444800445912563712-fYPP?utm_source=share&utm_medium=member_android&rcm=ACoAAEbssncBaAGiM0S7kVqrjehXyLrV_-japFo
 > [LinkedIn post URL]
 
 ## For Second Year Buddies
