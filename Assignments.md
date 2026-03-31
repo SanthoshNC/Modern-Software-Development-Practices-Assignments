@@ -24,8 +24,7 @@
 >
 > - Kindly submit the GitHub Repo URL:https://github.com/Dharsinijayaprakash/clickify-website
 >
-> - Kindly submit the Live Application URL (Domain):clickifybooth.vercel.app
->
+> - Kindly submit the Live Application URL (Domain): https://clickifybooth.vercel.app/
 > - Kindly submit the GitHub Pages (Documentation) URL:https://github.com/Dharsinijayaprakash/clickify-website/blob/main/documentation.md
 
 # 4 Linkedin Post
