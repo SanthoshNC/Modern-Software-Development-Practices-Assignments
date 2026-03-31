@@ -39,7 +39,7 @@
 # 4 Linkedin Post
 > Submit the LinkedIn post URL
 > 
-> [LinkedIn post URL]
+> [https://www.linkedin.com/posts/harish-v-4564312a4_ai-edtech-fullstackdevelopment-ugcPost-7444651583927382016-KtaT?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAElj7EIBAE41ilBj3YIteqiTJl4qWUZTqgI]
 
 ## For Second Year Buddies
 
