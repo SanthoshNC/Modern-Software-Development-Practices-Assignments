@@ -40,23 +40,3 @@
 | LinkedIn Post | https://www.linkedin.com/posts/lokesh-verma17_a-step-forward-in-my-tech-journey-im-share-7444601725304573953-xdC_?utm_source=share&utm_medium=member_desktop&rcm=ACoAADSYCzgBhLLuUs4ljtthmOUoxjxqastdtHA |
 
 ---
-
-## For Second Year Buddies
-
----
-
-## 5. Certification Requirement
-
-| Certification | Verification Link |
-|---|---|
-| Introduction to Model Context Protocol | *(Link not provided)* |
-
-> 📄 **Certifications PDF (Google Drive):** *(Link not provided)*
-
----
-
-## 6. GitHub Profile README
-
-| Submission | URL |
-|---|---|
-| GitHub Profile README | *(Link not provided)* |
