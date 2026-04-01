@@ -31,15 +31,15 @@
 > - ( https://github.com/Hema-10/Notes_Generator )
 >
 > - Kindly submit the Live Application URL (Domain)
-> - ( https://vercel.com/priyahema410-8534s-projects/notes-generator-zfdu )
->
+> - ( https://notes-generator-zfdu.vercel.app/ )
+> - 
 > - Kindly submit the GitHub Pages (Documentation) URL
-> - ( https://github.com/Hema-10/Notes_Generator )
+> - ( https://github.com/10-Shyam/Notes_Generator/blob/main/README.md )
 
 # 4 Linkedin Post
 > Submit the LinkedIn post URL
 > 
-> [LinkedIn post URL]
+> [ https://www.linkedin.com/posts/dhinesha-g-673601292_moderndevelopment-buildwithai-learningbydoing-activity-7444800447044972544-5KSi?utm_source=share&utm_medium=member_android&rcm=ACoAAEbkphYB2yF3DiJws8DXuBCyLk2jJp3M8KY ]
 
 ## For Second Year Buddies
 
