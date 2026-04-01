@@ -2,35 +2,34 @@
 
 # 1 Certification Requirement
 > - AI Fluency for Students
->
+>https://verify.skilljar.com/c/7va7nyj6kqzq
 > Kindly submit the verification link here 
 > - Introduction to Agent Skills
->
+>https://verify.skilljar.com/c/dbi92hpja3k4
 > Kindly submit the verification link here
 > 
-> Kindly upload the certifications PDF in Google Drive Link
 
 # 2 Individual Project: Personal Portfolio
 > Personal Portfolio Project
 >
 > - Kindly submit the GitHub Repo URL
->
+>https://github.com/pkrishnamoorth/portfolio-website
 > - Kindly submit the Vercel Deployment URL
->
+>https://portfolio-site-mu-three.vercel.app/
 > - Kindly submit the GitHub Pages (Documentation) URL
-
+https://pkrishnamoorth.github.io/portfolio-website/
 # 3 Team Project: AI Full Stack Application
 > Team Project: AI Full Stack Application
 >
 > - Kindly submit the GitHub Repo URL
->
+>https://github.com/Harishaiml/swapgyaan.ai
 > - Kindly submit the Live Application URL (Domain)
->
+>https://swapgyaan-ai.web.app/
 > - Kindly submit the GitHub Pages (Documentation) URL
-
+https://jaishivani.github.io/1credit_full_Website/
 # 4 Linkedin Post
 > Submit the LinkedIn post URL
-> 
+> https://www.linkedin.com/feed/update/urn:li:activity:7444733450777169920/?originTrackingId=zOjXLow0jytcZiVZMvnvig%3D%3D
 > [LinkedIn post URL]
 
 ## For Second Year Buddies
