@@ -2,45 +2,35 @@
 
 # 1 Certification Requirement
 > - AI Fluency for Students
+>   [verification link](https://verify.skilljar.com/c/tquv4voxiv2w)
 >
-> Kindly submit the verification link here 
 > - Introduction to Agent Skills
->
-> Kindly submit the verification link here
-> 
-> Kindly upload the certifications PDF in Google Drive Link
+>   [verification link](https://verify.skilljar.com/c/oih9nzf8x2nc)
 
 # 2 Individual Project: Personal Portfolio
 > Personal Portfolio Project
+> - [portfolio](https://sakthivel.daeq.in)
+> 
+> - Deployment URL : sakthivel-bg1gzcbb8-sakthivel280s-projects.vercel.app
+>     - [deployment url link](sakthivel-bg1gzcbb8-sakthivel280s-projects.vercel.app)
 >
-> - Kindly submit the GitHub Repo URL
->
-> - Kindly submit the Vercel Deployment URL
->
-> - Kindly submit the GitHub Pages (Documentation) URL
+> - Giithub pages docs - https://sakthivel280.github.io/portfolio/
+>    - [GitHub Pages Documentation URL](https://sakthivel280.github.io/portfolio/)
 
 # 3 Team Project: AI Full Stack Application
 > Team Project: AI Full Stack Application
 >
-> - Kindly submit the GitHub Repo URL
+> - [github link](https://github.com/SAKTHIVEL280/taskflow.git)
 >
-> - Kindly submit the Live Application URL (Domain)
->
-> - Kindly submit the GitHub Pages (Documentation) URL
+> - Deployment URL : https://taskflow.daeq.in
+>     - [deployment url link](https://taskflow.daeq.in)
+> 
+> - Giithub pages docs - https://sakthivel280.github.io/taskflow/
+>    - [GitHub Pages Documentation URL](https://sakthivel280.github.io/taskflow/)
 
 # 4 Linkedin Post
-> Submit the LinkedIn post URL
-> 
-> [LinkedIn post URL]
+> [LinkedIn post URL](https://www.linkedin.com/posts/sakthivel-e-1924a0292_modernsoftwaredevelopment-github-ai-ugcPost-7444306322336083968-n1SZ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEboOv4Bim4ehkPaxkygkPfn2ljDnxMiVu8)
 
-## For Second Year Buddies
-
-# 5 Certification Requirement
-> - Introduction to Model Context Protocol
->
-> Kindly submit the verification link here 
-> 
-> Kindly upload the certifications PDF in Google Drive Link
-
-# 6 GitHub Profile README
-> Kindly submit your GitHub Profile README URL
+# 5 GitHub Profile README
+> GitHub Profile README URL : https://github.com/SAKTHIVEL280/SAKTHIVEL280/blob/main/README.md
+>   - [link](https://github.com/SAKTHIVEL280/SAKTHIVEL280/blob/main/README.md)
