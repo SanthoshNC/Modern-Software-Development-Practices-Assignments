@@ -3,30 +3,30 @@
 # 1 Certification Requirement
 > - AI Fluency for Students
 >
-> Kindly submit the verification link here 
+> https://verify.skilljar.com/c/aej4rsiqitgi
 > - Introduction to Agent Skills
 >
-> Kindly submit the verification link here
+> https://verify.skilljar.com/c/9gzd5sepev5m
 > 
 > Kindly upload the certifications PDF in Google Drive Link
 
 # 2 Individual Project: Personal Portfolio
 > Personal Portfolio Project
 >
-> - Kindly submit the GitHub Repo URL
+> https://github.com/Divyesh2286/divyesh-s-ai-portfolio
 >
-> - Kindly submit the Vercel Deployment URL
+> https://vercel.com/divyesh2286s-projects/divyesh-s-ai-portfolio
 >
-> - Kindly submit the GitHub Pages (Documentation) URL
+> https://github.com/Divyesh2286/divyesh-s-ai-portfolio
 
 # 3 Team Project: AI Full Stack Application
 > Team Project: AI Full Stack Application
 >
-> - Kindly submit the GitHub Repo URL
+> https://github.com/Divyesh2286/Team-project
 >
-> - Kindly submit the Live Application URL (Domain)
+>shopmaster-three.vercel.app
 >
-> - Kindly submit the GitHub Pages (Documentation) URL
+> https://github.com/Divyesh2286/Team-project
 
 # 4 Linkedin Post
 > Submit the LinkedIn post URL
@@ -38,9 +38,9 @@
 # 5 Certification Requirement
 > - Introduction to Model Context Protocol
 >
-> Kindly submit the verification link here 
+> https://verify.skilljar.com/c/jp586cs83u3u
 > 
 > Kindly upload the certifications PDF in Google Drive Link
 
 # 6 GitHub Profile README
-> Kindly submit your GitHub Profile README URL
+https://github.com/Divyesh2286/Divyesh2286/blob/main/README.md
