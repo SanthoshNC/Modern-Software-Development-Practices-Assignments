@@ -31,7 +31,7 @@
 # 4 Linkedin Post
 > Submit the LinkedIn post URL
 > 
-> [LinkedIn post URL]
+> https://www.linkedin.com/posts/divyesh-a-70b4963a3_aijourney-moderndevelopment-buildwithai-ugcPost-7446764254432690176-VJeC?utm_source=share&utm_medium=member_android&rcm=ACoAAGLZZXsBgH0BTZv7hzGXjfTMEmqpHq0WHts
 
 ## For Second Year Buddies
 
