@@ -1,46 +1,52 @@
 # Assignment Submissions
 
-# 1 Certification Requirement
-> - AI Fluency for Students
->
-> Kindly submit the verification link here 
-> - Introduction to Agent Skills
->
-> Kindly submit the verification link here
-> 
-> Kindly upload the certifications PDF in Google Drive Link
+---
 
-# 2 Individual Project: Personal Portfolio
-> Personal Portfolio Project
->
-> - Kindly submit the GitHub Repo URL
->
-> - Kindly submit the Vercel Deployment URL
->
-> - Kindly submit the GitHub Pages (Documentation) URL
+## 1. Certification Requirement
 
-# 3 Team Project: AI Full Stack Application
-> Team Project: AI Full Stack Application
->
-> - Kindly submit the GitHub Repo URL
->
-> - Kindly submit the Live Application URL (Domain)
->
-> - Kindly submit the GitHub Pages (Documentation) URL
+| Requirement                                      | Link |
+|--------------------------------------------------|------|
+| AI Fluency for Students – Verification           |http://verify.skilljar.com/c/9nidgphumktr|
+| Introduction to Agent Skills – Verification      |http://verify.skilljar.com/c/8tsbxvys8ja3|
+| Certificates PDF (Google Drive)                  | https://drive.google.com/drive/folders/1HNdueDI6ou3fmfg3cWRG0qb9c2n42AGH?usp=drive_link |
 
-# 4 Linkedin Post
-> Submit the LinkedIn post URL
-> 
-> [LinkedIn post URL]
+---
 
-## For Second Year Buddies
+## 2. Individual Project: Personal Portfolio
 
-# 5 Certification Requirement
-> - Introduction to Model Context Protocol
->
-> Kindly submit the verification link here 
-> 
-> Kindly upload the certifications PDF in Google Drive Link
+| Component                         | Link |
+|----------------------------------|------|
+| GitHub Repository                | https://github.com/Castret/personal-portfolio |
+| Vercel Deployment               |https://portfolio-ivory-two-aqlgqkpx5r.vercel.app |
+| Documentation (GitHub Pages)    |https://castret.github.io/personal-portfolio/|
 
-# 6 GitHub Profile README
-> Kindly submit your GitHub Profile README URL
+---
+
+## 3. Team Project: AI Full Stack Application
+
+| Component                         | Link |
+|----------------------------------|------|
+| GitHub Repository                |https://github.com/Hema-10/Notes_Generator |
+| Live Application (Domain)        | https://notes-generator-zfdu.vercel.app/ |
+| Documentation (GitHub Pages)    |https://github.com/10-Shyam/Notes_Generator/blob/main/README.md |
+
+---
+
+## 4. LinkedIn Post
+
+| Requirement        | Link |
+|-------------------|------|
+| LinkedIn Post URL |https://www.linkedin.com/posts/dhinesha-g-673601292_moderndevelopment-buildwithai-learningbydoing-activity-7444800447044972544-5KSi?utm_source=share&utm_medium=member_android&rcm=ACoAAEbkphYB2yF3DiJws8DXuBCyLk2jJp3M8KY|
+
+---
+
+## Submission Checklist
+
+- [ ] All verification links provided  
+- [ ] Google Drive link is accessible  
+- [ ] GitHub repositories are public  
+- [ ] Applications are deployed and working  
+- [ ] Documentation links are correct  
+- [ ] LinkedIn post submitted  
+
+---
